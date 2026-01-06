@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="analog-clock">
+        <div class="clock-face">
+            <div class="hour-hand" id="hourHand"></div>
+            <div class="minute-hand" id="minuteHand"></div>
+            <div class="second-hand" id="secondHand"></div>
+            <div class="center-dot"></div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="clock-section">
+            <h1>Live Clock</h1>
+            <div class="clock" id="clock"></div>
+            <div class="date" id="date"></div>
+        </div>
+
+        <div class="counter-section">
+            <h2>Time Counter</h2>
+            <div class="time-inputs">
+                <div class="input-group">
+                    <label>Start Time</label>
+                    <input type="time" id="startTime" value="09:00">
+                </div>
+                <div class="input-group">
+                    <label>End Time</label>
+                    <input type="time" id="endTime" value="18:00">
+                </div>
+            </div>
+            
+            <button id="startCounter">Start Counter</button>
+            
+            <div class="counter-display">
+                <div class="counter-item">
+                    <span class="counter-value" id="hours">00</span>
+                    <span class="counter-label">Hours</span>
+                </div>
+                <div class="counter-separator">:</div>
+                <div class="counter-item">
+                    <span class="counter-value" id="minutes">00</span>
+                    <span class="counter-label">Minutes</span>
+                </div>
+                <div class="counter-separator">:</div>
+                <div class="counter-item">
+                    <span class="counter-value" id="seconds">00</span>
+                    <span class="counter-label">Seconds</span>
+                </div>
+            </div>
+            
+            <div class="status" id="status"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
